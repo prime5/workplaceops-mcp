@@ -1,6 +1,6 @@
-# Dependency and licensing review · v0.4.0
+# Dependency and licensing review · v0.4.1
 
-**Repository license recommendation** — [MIT](https://opensource.org/license/mit) is a short permissive option for the original portfolio code and documentation. It permits reuse with preservation of the copyright and permission notice. The owner has yet to select a license. This recommendation grants no rights by itself.
+The original code and documentation are licensed under the [MIT License](../LICENSE). The v0.4.1 publication release retains the dependencies reviewed for v0.4.0.
 
 The source release includes dependency declarations and a lockfile. It excludes environments, wheels and third-party source distributions. Each dependency keeps its own terms.
 

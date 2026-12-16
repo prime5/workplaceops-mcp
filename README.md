@@ -1,6 +1,6 @@
 # WorkplaceOps MCP
 
-**v0.4.0 · Python 3.11+ · FastMCP · SQLite · 92 automated tests**
+**v0.4.1 · Python 3.11+ · FastMCP · SQLite · 92 automated tests**
 
 WorkplaceOps is a local workplace planning service for AI clients. It lets a client find desks that meet a team's requirements, submit a proposal and check its status. The server checks permissions, inventory and budget before an independent approver can reserve desks. It uses synthetic inventory across Fremont, Mountain View and San Francisco.
 
@@ -107,8 +107,8 @@ The complete locked suite includes the 16 agent tests. Run `uv run --locked pyte
 | [Agent](test_agent.py) | 16 | Discovery, constrained searches, consent, rejection and reporting |
 | **Total** | **92** | **All passed locally** |
 
-Local v0.4 runs passed on Python 3.11, 3.12, 3.13, 3.14 and 3.15.0rc1. Hosted CI and stable Python 3.15 remain unverified. This prototype has no live issuer integration test, automated key rotation, token revocation, external audit sink or public deployment. A shared zone does not establish physical adjacency.
+Local v0.4 runs passed on Python 3.11, 3.12, 3.13, 3.14 and 3.15.0rc1. See [GitHub Actions](https://github.com/prime5/workplaceops-mcp/actions/workflows/ci.yml) for hosted results. This prototype has no live issuer integration test, automated key rotation, token revocation, external audit sink or public deployment. A shared zone does not establish physical adjacency.
 
 ## License
 
-The repository owner has not selected a license for the original work. The [dependency review](docs/DEPENDENCIES.md) records the 55 locked packages, distribution considerations and the MIT recommendation.
+Copyright © 2026 Pramathesh Malshe. The original code and documentation are available under the [MIT License](LICENSE). Third-party packages retain their [respective licenses](docs/DEPENDENCIES.md).

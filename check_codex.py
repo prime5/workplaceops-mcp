@@ -38,7 +38,7 @@ async def check(home):
 
     try:
         async with asyncio.timeout(45):
-            await send("initialize", {"clientInfo": {"name": "workplace_check", "version": "0.4.0"},
+            await send("initialize", {"clientInfo": {"name": "workplace_check", "version": "0.4.1"},
                                       "capabilities": {"experimentalApi": True}}, 1)
             await send("initialized", {})
             info = await send("thread/start", {"cwd": str(ROOT), "ephemeral": True,
