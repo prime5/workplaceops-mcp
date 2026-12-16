@@ -9,3 +9,15 @@ __pycache__/
 *.pem
 *.key
 *.sqlite*
+
+# Local demonstration traces, credentials and generated artifacts
+.DS_Store
+*.log
+*.pyc
+*.p12
+*.pfx
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/

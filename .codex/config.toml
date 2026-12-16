@@ -1,0 +1,11 @@
+[mcp_servers.workplaceops]
+command = "uv"
+args = ["run", "--no-sync", "server.py"]
+enabled_tools = ["list_offices", "get_office_layout", "search_available_desks", "get_allocation_status"]
+startup_timeout_sec = 15
+
+[mcp_servers.workplaceops.env]
+WORKPLACE_DB = ".codex-demo.db"
+WORKPLACE_ACTOR = "codex-reader"
+WORKPLACE_ROLE = "reader"
+WORKPLACE_DEPARTMENTS = "engineering"

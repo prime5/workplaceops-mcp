@@ -83,6 +83,8 @@ def identity(http):
 
     role = os.getenv("WORKPLACE_ROLE", "requester")
     actions = {
+        "reader": set(),
+        "proposer": {"request"},
         "requester": {"request", "cancel"},
         "approver": {"approve"},
         "operator": {"execute", "cancel"},
