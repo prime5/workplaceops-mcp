@@ -34,7 +34,7 @@ The fix runs complete database operations on up to four AnyIO workers. A real HT
 - [Protocol tests](../test_protocol.py) cover HTTP contention, worker saturation, JWT validation, realm isolation, MCP annotations and prompt fields.
 - [Migration tests](../test_schema.py) cover invalid departments, overlapping obligations, unknown versions, schema validation and explicit migration.
 - [Integrity tests](../test_integrity.py) cover competing approvals and cancellations, retries, authorization, stale proposals, audit privacy and immutable execution.
-- The v0.3.1 checkpoint passed 76 tests. A separate check against the actual v0.2 writer from commit `63fcf40` failed the allocation version trigger and left the proposal pending. Prevent older processes from opening upgraded files because other tables and reads remain accessible to filesystem users.
+- The v0.3.1 checkpoint passed 76 tests. A separate check against the actual v0.2 writer from commit [`95664ca`](https://github.com/prime5/workplaceops-mcp/commit/95664ca735aea0787ba8bb4fb42bef9e123c3df9) failed the allocation version trigger and left the proposal pending. Prevent older processes from opening upgraded files because other tables and reads remain accessible to filesystem users.
 
 ## Residual risks
 
